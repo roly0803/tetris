@@ -1,0 +1,6 @@
+{
+  "name": "테트리스 아케이드",
+  "description": "정밀한 조작감과 7-백 시스템, SRS 회전, 고스트 블록을 지원하는 클래식 테트리스 게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
